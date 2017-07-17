@@ -46,7 +46,7 @@ No data.
 | GCOUNT | integer | 1 | number of groups |
 | TFIELDS | integer | 8 |number of table fields |
 | EXTNAME | string | 'OBSINFO' | name of binary table |      
-| FITSTYPE | string | 'DEFITS' | declares DEFITS |
+| FITSTYPE | string | 'DESHIMAFITS' | declares DESHIMA FITS |
 | TELESCOP | string | - | name of used telescope |
 | DATE-OBS | string | - | YYYY-mm-ddTHH:MM:SS.sss |
 | OBSERVER | string | - | name of observer |
