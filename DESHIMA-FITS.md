@@ -46,7 +46,7 @@ No data.
 | GCOUNT | integer | 1 | number of groups |
 | TFIELDS | integer | 8 |number of table fields |
 | EXTNAME | string | 'OBSINFO' | name of binary table |      
-| FITSTYPE | string | 'DESHIMAFITS' | declares DESHIMA FITS |
+| FITSTYPE | string | 'DESHIMAFITSv0' | declares DESHIMA FITS |
 | TELESCOP | string | - | name of used telescope |
 | DATE-OBS | string | - | YYYY-mm-ddTHH:MM:SS.sss |
 | OBSERVER | string | - | name of observer |
@@ -56,10 +56,10 @@ No data.
 | EQUINOX | float | - | equinox of coordinates |
 | TTYPE1 | string | 'pixelid' | label for field 1 |
 | TFORM1 | string | 'K' | data format of field 1 |
-| TTYPE2 | string | 'offsetra' | label for field 2 |
+| TTYPE2 | string | 'offsetaz' | label for field 2 |
 | TFORM2 | string | 'D' | data format of field 2 |
 | TUNIT2 | string | 'deg' | data unit of field 2 |
-| TTYPE3 | string | 'offsetdec' | label for field 3 |
+| TTYPE3 | string | 'offsetel' | label for field 3 |
 | TFORM3 | string | 'D' | data format of field 3 |
 | TUNIT3 | string | 'deg' | data unit of field 3 |
 | TTYPE4 | string | 'interval' | label for field 4 |
@@ -71,23 +71,27 @@ No data.
 | TTYPE6 | string | 'beamsize' | label for field 6 |
 | TFORM6 | string | 'D' | data format of field 6 |
 | TUNIT6 | string | 'deg' | data unit of field 6 |
-| TTYPE7 | string | 'kidids' | label for field 7 |
-| TFORM7 | string | '[Nkids]K' | data format of field 7 |
-| TTYPE8 | string | 'kidfreqs' | label for field 8 |
-| TFORM8 | string | '[Nkids]D' | data format of field 8 |
+| TTYPE7 | string | 'gain' | label for field 7 |
+| TFORM7 | string | 'D' | data format of field 7 |
+| TUNIT7 | string | '1' | data unit of field 7 |
+| TTYPE8 | string | 'kidids' | label for field 8 |
+| TFORM8 | string | '[Nkids]K' | data format of field 8 |
+| TTYPE9 | string | 'kidfreqs' | label for field 9 |
+| TFORM9 | string | '[Nkids]D' | data format of field 9 |
 
 ### Data
 
 | Field No. | Field Name | Data Type | Description |
 | --------- | ---------- | --------- | ----------- |
 | 1 | pixelid | integer | - |
-| 2 | offsetra | float | - |
-| 3 | offsetdec | float | - |
+| 2 | offsetaz | float | - |
+| 3 | offsetel | float | - |
 | 4 | interval | float | - |
 | 5 | integtime | float | - |
 | 6 | beamsize | float | - |
-| 7 | kidids | integer | - |
-| 8 | kidfreqs | float | - |
+| 7 | gain | float | - |
+| 8 | kidids | integer | - |
+| 9 | kidfreqs | float | - |
 
 ## READOUT
 
@@ -143,12 +147,18 @@ No data.
 | TFORM1 | string | '26A' | label for field 1 |
 | TTYPE2 | string | 'scantype' | label for field 2 |
 | TFORM2 | string | '??A' | data format of field 2 |
-| TTYPE3 | string | 'ra' | label for field 3 |
+| TTYPE3 | string | 'az' | label for field 3 |
 | TFORM3 | string | 'D' | data format of field 3 |
 | TUNIT3 | string | 'deg' | data unit of field 3 |
-| TTYPE4 | string | 'dec' | label for field 4 |
+| TTYPE4 | string | 'el' | label for field 4 |
 | TFORM4 | string | 'D' | data format of field 4 |
 | TUNIT4 | string | 'deg' | data unit of field 4 |
+| TTYPE5 | string | 'ra' | label for field 5 |
+| TFORM5 | string | 'D' | data format of field 5 |
+| TUNIT5 | string | 'deg' | data unit of field 5 |
+| TTYPE6 | string | 'dec' | label for field 6 |
+| TFORM6 | string | 'D' | data format of field 6 |
+| TUNIT6 | string | 'deg' | data unit of field 6 |
 
 ### Data
 
@@ -156,8 +166,10 @@ No data.
 | --------- | ---------- | --------- | ----------- |
 | 1 | starttime | string | 'YYYY-mm-ddTHH:MM:SS.ssssss' |
 | 2 | scantype | string | - |
-| 3 | ra | float | - |
-| 4 | dec | float | - |
+| 3 | az | float | - |
+| 4 | el | float | - |
+| 5 | ra | float | - |
+| 6 | dec | float | - |
 
 ## FILTERS
 
@@ -182,6 +194,9 @@ No data.
 | TTYPE3 | string | 'bandpass' | label for field 3 |
 | TFORM3 | string | '[Nfreq]D' | data format of field 3 |
 | TUNIT3 | string | 'a.u.' | data unit of field 3 |
+| TTYPE4 | string | 'lorentz' | label for field 4 |
+| TFORM4 | string | '4D' | data format of field 4 |
+| TUNIT4 | string | 'a.u.' | data unit of field 4 |
 | CTYPE3 | string | 'FREQ' | - |
 | CRVAL3 | float | 0.0 | - |
 | CRPIX3 | float | 0.0 | - |
@@ -194,3 +209,4 @@ No data.
 | 1 | pixelid | integer | - |
 | 2 | kidid | integer | - |
 | 3 | bandpass | float | - |
+| 4 | lorentz | float | - |
