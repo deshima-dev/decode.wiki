@@ -9,11 +9,6 @@
 | READOUT | BinTableHDU | power-converted DESHIMA readout |
 | ANTENNA | BinTableHDU | antenna logging with scantype |
 | FILTERS | BinTableHDU | filter bandpass characteristics of each KID |
-
-### Optional HDUs
-
-| HDU Name | HDU Type | Description |
-| -------- | -------- | ----------- |
 | WEATHER | BinTableHDU | weather information (not used for creating an array?) |
 
 ## PRIMARY
