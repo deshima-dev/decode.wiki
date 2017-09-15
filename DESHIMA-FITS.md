@@ -43,6 +43,8 @@ No data.
 | EXTNAME | string | 'OBSINFO' | name of binary table |      
 | FITSTYPE | string | 'DESHIMAFITSv0' | declares DESHIMA FITS |
 | TELESCOP | string | - | name of used telescope |
+| SITELON | float | - | site longitude in units of deg |
+| SITELAT | float | - | site latitude in units of deg |
 | DATE-OBS | string | - | YYYY-mm-ddTHH:MM:SS.sss |
 | OBSERVER | string | - | name of observer |
 | OBJECT | string | - | name of observed object |
