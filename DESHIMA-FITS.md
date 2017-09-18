@@ -1,4 +1,5 @@
-**This page and its contents are now moved to the DESHIMA Wiki**
+**This page and its contents are now moved to the DESHIMA Wiki.**
+
 **Do not edit this page !!**
 
 ## Overview
