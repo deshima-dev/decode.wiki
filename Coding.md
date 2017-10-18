@@ -6,3 +6,7 @@
 ## PEP8
 
 + [はじめに — pep8-ja 1.0 ドキュメント](http://pep8-ja.readthedocs.io/ja/latest/)
+
+## Release De:code at PyPI
+
++ [Pythonで作成したライブラリを、PyPIに公開/アップロードする - Qiita](https://qiita.com/icoxfog417/items/edba14600323df6bf5e0)
