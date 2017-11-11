@@ -32,7 +32,7 @@ See https://github.com/pyenv/pyenv#installation for more information.
 
 ## Install Anaconda3 via pyenv
 
-The latest version of Anaconda3 is 4.4.0 (at 10 Nov 2017).
+The latest version of Anaconda3 is 4.4.0 (10 Nov 2017).
 The following script will install it and change the global python as it.
 
 ```
