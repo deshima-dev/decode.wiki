@@ -59,9 +59,9 @@ Other required packages such as NumPy, SciPy, Astropy are already installed with
 $ pip install decode
 ```
 
-Now you can use De:code in your (I)Python or Jupyter.
+Now you can use De:code on your (I)Python or Jupyter.
 Enjoy!
 
-```
+```py 
 >>> import decode as dc 
 ```
