@@ -7,7 +7,7 @@ This page describe how you should do that on your Mac.
 ## Install pyenv
 
 The following commands will install and configure pyenv.
-There are to options to install it.
+There are two ways to install it.
 If you are using Homebrew:
 
 ```
@@ -37,7 +37,7 @@ See https://github.com/pyenv/pyenv#installation for more information.
 ## Install Anaconda3 via pyenv
 
 The latest version of Anaconda3 is 4.4.0 (10 Nov 2017).
-The following command will install it and change the global python to it.
+The following commands will install it and change the global python to it.
 
 ```
 $ pyenv install anaconda3-4.4.0
@@ -82,10 +82,10 @@ $ pip install --upgrade --upgrade-strategy only-if-needed decode
 
 The option `--upgrade-strategy only-if-needed` is recommended
 because pip will try to upgrade **all** dependencies of De:code
-such as NumPy (as is one of dependencies of [xarray][xarray]).
+such as NumPy (as is one of dependencies of [xarray][xarray]) as default.
 Anaconda's NumPy/SciPy are using special backend called [Intel Math Kernel Library (MKL)][mkl],
 which enables to use NumPy/SciPy in multi core processing of Python,
-but upgrading them by pip will unbind MKL from them and such functionality is no longer supported.
+but upgrading them by pip will unbind MKL from them and such functionality will be no longer supported.
 So be careful!
 
 [mkl]: https://software.intel.com/en-us/mkl
