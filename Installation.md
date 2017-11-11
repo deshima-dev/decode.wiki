@@ -1,6 +1,7 @@
 De:code requires Python 3.5 or higher.
-The recommended way is to install De:code in an [Anaconda](https://www.anaconda.com/what-is-anaconda/) environment.
+The recommended way is to install De:code in an [Anaconda][Anaconda] environment.
 This page describe how you should do that on your Mac.
+[Anaconda]: https://www.anaconda.com/what-is-anaconda/
 
 ## Install pyenv
 
@@ -51,9 +52,10 @@ $ pyenv versions
 
 ## Install De:code
 
-The following script will De:code.
-As a required package, [xarray](http://xarray.pydata.org) will be also installed together with De:code.
+The following script will install De:code.
+As a required package, [xarray][xarray] will be also installed together with De:code.
 Other required packages such as NumPy, SciPy, Astropy are already installed with Anaconda3.
+[xarray]: http://xarray.pydata.org
 
 ```
 $ pip install decode
@@ -65,3 +67,21 @@ Enjoy!
 ```py 
 >>> import decode as dc 
 ```
+
+## Upgrade De:code
+
+The following script will upgrade De:code to the latest version.
+
+```
+$ pip install --upgrade --upgrade-strategy only-if-needed decode
+```
+
+The option `--upgrade-strategy only-if-needed` is recommended
+because pip will try to upgrade **all** dependencies of De:code
+such as NumPy (as is one of dependencies of [xarray][xarray]).
+Anaconda's NumPy/SciPy is using special backend called [Intel Math Kernel Library (MKL)][mkl],
+which enables to use NumPy/SciPy in multi core processing of Python,
+but upgrading them by pip will unbind MKL.
+So be careful!
+
+[mkl]: https://software.intel.com/en-us/mkl
