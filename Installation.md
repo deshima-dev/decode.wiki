@@ -24,8 +24,15 @@ $ echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init -)"\
 
 ### Install Anaconda3 via pyenv
 
+The latest version of Anaconda3 is 4.4.0 (at 10 Nov 2017).
+The following script install it and change the global python as it.
+
 ```
-$ pyenv install 
+$ pyenv install anaconda3-4.4.0
+$ pyenv global anaconda3-4.4.0
 ```
 
+You can now type `(i)python` to start (I)Python installed.
+
 ## Install De:code
+
