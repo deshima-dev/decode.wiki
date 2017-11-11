@@ -2,7 +2,7 @@
 
 De:code requires Python 3.5 or higher.
 The recommended way is to install De:code in an Anaconda3 environment.
-This page describe how you should install the related tools.
+This page describe how you should do that on your Mac.
 
 ### Install pyenv
 
@@ -29,6 +29,8 @@ The following script will show all versions of Python installed to your Mac.
 $ pyenv versions
 * system
 ```
+
+See [https://github.com/pyenv/pyenv#installation] for more information.
 
 ### Install Anaconda3 via pyenv
 
