@@ -84,7 +84,7 @@ The option `--upgrade-strategy only-if-needed` is recommended
 because pip will try to upgrade **all** dependencies of De:code
 such as NumPy (as is one of dependencies of [xarray][xarray]) as default.
 Anaconda's NumPy/SciPy are using special backend called [Intel Math Kernel Library (MKL)][mkl],
-which enables to use NumPy/SciPy in multi core processing of Python,
+which enables to use NumPy/SciPy in multi core processing,
 but upgrading them by pip will unbind MKL from them and such functionality will be no longer supported.
 So be careful!
 
