@@ -35,7 +35,7 @@ See https://github.com/pyenv/pyenv#installation for more information.
 ## Install Anaconda3 via pyenv
 
 The latest version of Anaconda3 is 4.4.0 (10 Nov 2017).
-The following script will install it and change the global python as it.
+The following script will install it and change the global python to it.
 
 ```
 $ pyenv install anaconda3-4.4.0
@@ -81,9 +81,9 @@ $ pip install --upgrade --upgrade-strategy only-if-needed decode
 The option `--upgrade-strategy only-if-needed` is recommended
 because pip will try to upgrade **all** dependencies of De:code
 such as NumPy (as is one of dependencies of [xarray][xarray]).
-Anaconda's NumPy/SciPy is using special backend called [Intel Math Kernel Library (MKL)][mkl],
+Anaconda's NumPy/SciPy are using special backend called [Intel Math Kernel Library (MKL)][mkl],
 which enables to use NumPy/SciPy in multi core processing of Python,
-but upgrading them by pip will unbind MKL from them.
+but upgrading them by pip will unbind MKL from them and such functionality is no longer supported.
 So be careful!
 
 [mkl]: https://software.intel.com/en-us/mkl
