@@ -30,7 +30,7 @@ $ pyenv versions
 * system
 ```
 
-See [https://github.com/pyenv/pyenv#installation] for more information.
+See https://github.com/pyenv/pyenv#installation for more information.
 
 ### Install Anaconda3 via pyenv
 
