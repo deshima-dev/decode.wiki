@@ -22,8 +22,8 @@ $ echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bash_profile
 $ echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init -)"\nfi' >> ~/.bash_profile
 ```
 
-The following script will show all versions of Python installed to your Mac.
-(But at this moment, only the system Python may be listed)
+The following script will show all versions of Python installed to your Mac
+(But at this moment, only the system Python may be listed).
 
 ```
 $ pyenv versions
@@ -54,6 +54,7 @@ $ pyenv versions
 ## Install De:code
 
 You need to install [xarray](http://xarray.pydata.org) together with De:code.
+Other required packages such as NumPy, SciPy, Astropy are already installed with Anaconda3.
 
 ```
 $ pip install decode xarray
