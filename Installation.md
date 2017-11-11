@@ -56,6 +56,7 @@ $ pyenv versions
 The following script will install De:code.
 As a required package, [xarray][xarray] will be also installed together with De:code.
 Other required packages such as NumPy, SciPy, Astropy are already installed with Anaconda3.
+
 [xarray]: http://xarray.pydata.org
 
 ```
