@@ -51,9 +51,17 @@ $ pyenv versions
 
 ## Install De:code
 
-You need to install [xarray](http://xarray.pydata.org) together with De:code.
+The following script will De:code.
+As a required package, [xarray](http://xarray.pydata.org) will be also installed together with De:code.
 Other required packages such as NumPy, SciPy, Astropy are already installed with Anaconda3.
 
 ```
-$ pip install decode xarray
+$ pip install decode
+```
+
+Now you can use De:code in your (I)Python or Jupyter.
+Enjoy!
+
+```
+>>> import decode as dc 
 ```
