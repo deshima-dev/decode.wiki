@@ -52,3 +52,9 @@ $ pyenv versions
 ```
 
 ## Install De:code
+
+You need to install [xarray](http://xarray.pydata.org) together with De:code.
+
+```
+$ pip install decode xarray
+```
