@@ -83,7 +83,7 @@ because pip will try to upgrade **all** dependencies of De:code
 such as NumPy (as is one of dependencies of [xarray][xarray]).
 Anaconda's NumPy/SciPy is using special backend called [Intel Math Kernel Library (MKL)][mkl],
 which enables to use NumPy/SciPy in multi core processing of Python,
-but upgrading them by pip will unbind MKL.
+but upgrading them by pip will unbind MKL from them.
 So be careful!
 
 [mkl]: https://software.intel.com/en-us/mkl
