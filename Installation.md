@@ -6,6 +6,8 @@ This page describe how you should do that on your Mac.
 
 ## Install pyenv
 
+The following commands will install and configure pyenv.
+There are to options to install it.
 If you are using Homebrew:
 
 ```
@@ -22,7 +24,7 @@ $ echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bash_profile
 $ echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init -)"\nfi' >> ~/.bash_profile
 ```
 
-The following script will show all versions of Python installed to your Mac
+The following command will show all versions of Python installed to your Mac
 (But at this moment, only the system Python may be listed).
 
 ```
@@ -35,7 +37,7 @@ See https://github.com/pyenv/pyenv#installation for more information.
 ## Install Anaconda3 via pyenv
 
 The latest version of Anaconda3 is 4.4.0 (10 Nov 2017).
-The following script will install it and change the global python to it.
+The following command will install it and change the global python to it.
 
 ```
 $ pyenv install anaconda3-4.4.0
@@ -53,7 +55,7 @@ $ pyenv versions
 
 ## Install De:code
 
-The following script will install De:code.
+The following command will install De:code.
 As a required package, [xarray][xarray] will be also installed together with De:code.
 Other required packages such as NumPy, SciPy, Astropy are already installed with Anaconda3.
 
@@ -72,7 +74,7 @@ Enjoy!
 
 ## Upgrade De:code
 
-The following script will upgrade De:code to the latest version.
+The following command will upgrade De:code to the latest version.
 
 ```
 $ pip install --upgrade --upgrade-strategy only-if-needed decode
