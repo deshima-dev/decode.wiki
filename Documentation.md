@@ -10,15 +10,27 @@ The documentation is a series of HTML files under `/docs`.
 This directory has a unique URL, https://deshima-dev.github.io/decode by a functionality of GitHub Pages.
 You can see the settings of GitHub Pages at `Settings > GitHub Pages` in this repository.
 
-The build is executed by running shell a shell script under `/docs/_project`.
-This calls some Sphinx commands, so it requires some Python packages which can be installed by pip:
+The build is executed by running a shell script under `/docs/_project`.
+This calls some Sphinx commands, so it requires some Python packages, which can be installed by pip:
 
 ```
 $ pip install sphinx sphinx_rtd_theme
 ```
 
 where latter one is a theme package.
+There are two shell scripts for test build and main build respectively.
+Read the following section before you run these scripts.
 
 ## Test build
 
-## Build
+Test build is a build to create `/testdocs` directory and the documentation files in it.
+This affect nothing to `/docs`, so it is useful to have a look at a new documentation before main build.
+The shell script for test build is `/docs/_project/testbuild.sh`.
+
+## Main build
+
+Main build is a build to (re)create the documentation files in `/docs`,
+which are what we can see at https://deshima-dev.github.io/decode.
+This forcibly rewrite all the documentation files,
+so we strongly recommend to do a test build before main build.
+The shell script for test build is `/docs/_project/build.sh`.
