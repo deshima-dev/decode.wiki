@@ -3,14 +3,15 @@ De:code Software team use [Sphinx][sphinx] to create the documentation.
 This page describes how to build a new documentation after some releases.
 
 [sphinx]: http://www.sphinx-doc.org/ja/stable/
+[decode]: https://github.com/deshima-dev/decode
 
 ## About the documentation
 
 The documentation is a series of HTML files under `/docs`.
 This directory has a unique URL, https://deshima-dev.github.io/decode by a functionality of GitHub Pages.
-You can see the settings of GitHub Pages at `Settings > GitHub Pages` of this repository.
+You can see the settings of GitHub Pages at `Settings > GitHub Pages` of [deshima-dev/decode][decode].
 
-The build is executed by running a shell script under `/docs/_project`.
+The build is executed by running a shell script under `/docs/_project` on your local repository.
 This calls some Sphinx commands, so it requires some Python packages, which can be installed by pip:
 
 ```
