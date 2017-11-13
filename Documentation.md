@@ -8,7 +8,7 @@ This page describes how to build the documentation after some releases.
 
 The documentation is a series of HTML files under `/docs`.
 This directory has a unique URL, https://deshima-dev.github.io/decode by a functionality of GitHub Pages.
-You can see the settings of GitHub Pages at `Settings > GitHub Pages` in this repository.
+You can see the settings of GitHub Pages at `Settings > GitHub Pages` of this repository.
 
 The build is executed by running a shell script under `/docs/_project`.
 This calls some Sphinx commands, so it requires some Python packages, which can be installed by pip:
