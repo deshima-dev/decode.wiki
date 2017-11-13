@@ -1,1 +1,1 @@
-2017 Deshima Software Team
+©︎ 2017 Deshima Software Team
