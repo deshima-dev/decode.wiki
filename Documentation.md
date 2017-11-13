@@ -27,6 +27,11 @@ Test build is a build to create `/testdocs` directory and the documentation file
 This affect nothing to `/docs`, so it is useful to have a look at a new documentation before main build.
 The shell script for test build is `/docs/_project/testbuild.sh`.
 
+```
+$ cd /docs/_project
+$ ./testbuild.sh
+```
+
 ## Main build
 
 Main build is a build to (re)create the documentation files in `/docs`,
@@ -34,3 +39,8 @@ which are what we can see at https://deshima-dev.github.io/decode.
 This forcibly rewrite all the documentation files,
 so we strongly recommend to do a test build before main build.
 The shell script for test build is `/docs/_project/build.sh`.
+
+```
+$ cd /docs/_project
+$ ./build.sh
+```
