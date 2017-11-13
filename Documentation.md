@@ -1,6 +1,6 @@
 **INFO: this page is for De:code comitters.**
 De:code Software team use [Sphinx][sphinx] to create documentation.
-This page describes how to build the documentation after some releases.
+This page describes how to build a new documentation after some releases.
 
 [sphinx]: http://www.sphinx-doc.org/ja/stable/
 
