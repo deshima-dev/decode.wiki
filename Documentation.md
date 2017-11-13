@@ -17,7 +17,7 @@ This calls some Sphinx commands, so it requires some Python packages, which can 
 $ pip install sphinx sphinx_rtd_theme
 ```
 
-where latter one is a theme package.
+where the latter is a theme package.
 There are two shell scripts for test build and main build respectively.
 Read the following section before you run these scripts.
 
